@@ -1,6 +1,14 @@
 {
-  "events": [],
-  "fetchedAt": "2026-12-02T17:44:25.554466+00:00",
+  "events": [
+    {
+      "title": "Street Cravings",
+      "space": "Clarence Car Wash [Food Trucks Only]",
+      "startMs": 1797026400000,
+      "endMs": 1797035400000,
+      "color": "#0C823D"
+    }
+  ],
+  "fetchedAt": "2026-12-10T05:33:03.659769+00:00",
   "source": "thefoodcorridor.com",
   "listingId": "46758-clarence-creative-kitchen",
   "venuesSeen": [
