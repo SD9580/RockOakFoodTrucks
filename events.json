@@ -1,6 +1,28 @@
 {
-  "events": [],
-  "fetchedAt": "2026-12-29T09:38:41.226198+00:00",
+  "events": [
+    {
+      "title": "THE HDC",
+      "space": "Clarence Driving Range [Food Trucks Only]",
+      "startMs": 1798563600000,
+      "endMs": 1798581600000,
+      "color": "#0C823D"
+    },
+    {
+      "title": "THE HDC",
+      "space": "Clarence Car Wash [Food Trucks Only]",
+      "startMs": 1798646400000,
+      "endMs": 1798666200000,
+      "color": "#0C823D"
+    },
+    {
+      "title": "THE HDC",
+      "space": "Clarence Car Wash [Food Trucks Only]",
+      "startMs": 1798732800000,
+      "endMs": 1798754400000,
+      "color": "#0C823D"
+    }
+  ],
+  "fetchedAt": "2026-12-29T22:51:43.298698+00:00",
   "source": "thefoodcorridor.com",
   "listingId": "46758-clarence-creative-kitchen",
   "venuesSeen": [
