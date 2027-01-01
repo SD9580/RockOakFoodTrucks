@@ -1,14 +1,6 @@
 {
-  "events": [
-    {
-      "title": "THE HDC",
-      "space": "Clarence Car Wash [Food Trucks Only]",
-      "startMs": 1798732800000,
-      "endMs": 1798754400000,
-      "color": "#0C823D"
-    }
-  ],
-  "fetchedAt": "2026-12-31T05:43:25.130743+00:00",
+  "events": [],
+  "fetchedAt": "2027-01-01T08:55:42.095517+00:00",
   "source": "thefoodcorridor.com",
   "listingId": "46758-clarence-creative-kitchen",
   "venuesSeen": [
